@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.unikom.pekatoksin.HomeContainerFragment"
+        android:label="Beranda"
+        tools:layout="@layout/fragment_home_container" />
+
+    <fragment
+        android:id="@+id/navigation_deteksi"
+        android:name="com.unikom.pekatoksin.ui.DeteksiFragment"
+        android:label="Deteksi"
+        tools:layout="@layout/fragment_deteksi" />
+
+    <fragment
+        android:id="@+id/navigation_panduan"
+        android:name="com.unikom.pekatoksin.PanduanFragment"
+        android:label="Panduan Tindakan"
+        tools:layout="@layout/fragment_panduan">
+
+        <argument
+            android:name="scrollTo"
+            app:argType="string"
+            android:defaultValue="none" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profilTimFragment"
+        android:name="com.unikom.pekatoksin.ProfilTimFragment"
+        android:label="Profil Tim"
+        tools:layout="@layout/fragment_profil_tim" />
+
+    <fragment
+        android:id="@+id/navigation_riwayat"
+        android:name="com.unikom.pekatoksin.RiwayatFragment"
+        android:label="Riwayat"
+        tools:layout="@layout/fragment_riwayat" />
+
+
+</navigation>

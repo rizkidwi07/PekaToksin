@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna teks utama untuk light mode -->
+    <color name="text_primary">#222222</color>
+
+    <!-- Warna latar belakang fragment home (putih) -->
+    <color name="background_primary">#FFFFFF</color>
+
+    <!-- Warna teks tombol atau sekunder -->
+    <color name="text_secondary">#666666</color>
+
+    <!-- Tambahan jika diperlukan -->
+    <color name="button_bg">#1B3C53</color> <!-- biru -->
+    <color name="button_text">#FFFFFF</color> <!-- putih -->
+    <color name="button_pressed">#0F2A3D</color> <!-- contoh: biru tua -->
+    <color name="bottom_nav_ripple">#1B3C53</color> <!-- biru -->
+
+</resources>

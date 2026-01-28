@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Peka Toksin</string>
+
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="register_prompt">Belum punya akun? Daftar</string>
+
+    <string-array name="roles_array">
+        <item>Warga</item>
+        <item>Karang Taruna</item>
+        <item>Kantor Desa</item>
+    </string-array>
+
+    <string-array name="rw_array">
+        <item>RW 1</item>
+        <item>RW 2</item>
+        <item>RW 3</item>
+        <item>RW 4</item>
+        <item>RW 5</item>
+        <item>RW 6</item>
+        <item>RW 7</item>
+        <item>RW 8</item>
+        <item>RW 9</item>
+        <item>RW 10</item>
+        <item>RW 11</item>
+        <item>RW 12</item>
+        <item>RW 13</item>
+        <item>RW 14</item>
+        <item>RW 15</item>
+    </string-array>
+
+        <string name="home_instruction_warga">Gunakan fitur deteksi untuk memindai keberadaan jamur hitam melalui kamera secara langsung. Pastikan area terang dan kamera diarahkan ke permukaan yang ingin diperiksa.</string>
+        <string name="home_instruction_admin">Selamat datang. Anda dapat memantau data master dan laporan deteksi jamur hitam seluruh warga melalui menu yang tersedia di bagian bawah.</string>
+
+    <string-array name="laporan_karang_taruna_array">
+        <item>Semua Warga</item>
+        <item>Terdeteksi Jamur</item>
+        <item>Aman</item>
+    </string-array>
+
+    <string-array name="laporan_kantor_desa_array">
+        <item>Semua Warga</item>
+        <item>Terdeteksi Jamur</item>
+        <item>Aman</item>
+        <item>Wilayah Diuji</item>
+        <item>Wilayah Belum Diuji</item>
+    </string-array>
+
+</resources>

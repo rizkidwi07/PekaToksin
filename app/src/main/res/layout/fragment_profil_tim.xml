@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_primary"
+    android:paddingTop="8dp"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    android:paddingBottom="96dp"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:animation="@anim/fade_in">
+
+        <!-- Logo Sponsor -->
+        <ImageView
+            android:id="@+id/logoSponsor"
+            android:layout_width="300dp"
+            android:layout_height="80dp"
+            android:src="@drawable/logo_sponsor"
+            android:layout_marginBottom="8dp"
+            android:scaleType="fitCenter" />
+
+        <!-- Judul Program -->
+        <TextView
+            android:id="@+id/txtJudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pemberdayaan Karang Taruna Mengedukasi Peka Toksin Berbasis AI Sebagai Pencegah dan Pendeteksi Jamur Hitam Untuk Melindungi Kesehatan Warga Desa Pamekaran"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@color/text_primary"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"
+            android:includeFontPadding="false"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Deskripsi Program -->
+        <TextView
+            android:id="@+id/txtDeskripsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tema: Penguatan Pendidikan, Sains, dan Teknologi\n\n Inovasi berbasis AI untuk mendeteksi keberadaan jamur hitam secara real-time, mendukung kesehatan lingkungan masyarakat desa."
+            android:textColor="@color/text_secondary"
+            android:gravity="center"
+            android:textSize="14sp"
+            android:lineSpacingExtra="1dp"
+            android:includeFontPadding="false"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Gambar Tim -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/foto_team"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Tim Mahasiswa -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tim Mahasiswa:"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="- Nur Aisah (10522126 - Sistem Informasi)\n- Rizki Dwi Sya’bana Nugraha (10522121 - Sistem Informasi)\n- Rizka Dwi Putri Ningsih (10522139 - Sistem Informasi)\n- Rhadith Eka Erlangga S (10524103 - Sistem Informasi)\n- Abdul Malik Zulkifli Febrian (10123308 - Teknik Informatika)"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Dosen Pembimbing -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dosen Pembimbing:"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dr. Hj. Supriyati, S.E., M.Si., Ak., CA., ASEAN CPA., C.PI., CIAP., AMKI."
+            android:textColor="@color/text_secondary"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Sosial Media -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sosial Media:"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Instagram dan TikTok: @pekatoksin"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="16dp" />
+
+        <!-- CardView Kontak -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kontak Kami"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📞 0819-0428-6574"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✉️ pmpkm8063@gmail.com"
+                    android:textColor="@color/text_secondary" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Lokasi Program -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lokasi Program: Desa Pamekaran, Soreang, Bandung Barat"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="4dp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:src="@drawable/map_placeholder"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Terima Kasih -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terima kasih kepada Karang Taruna Desa Pamekaran, sponsor, dan seluruh pihak yang mendukung program ini."
+            android:textColor="@color/text_secondary"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+    </LinearLayout>
+</ScrollView>

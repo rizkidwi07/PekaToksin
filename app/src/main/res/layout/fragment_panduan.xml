@@ -1,0 +1,60 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_primary">
+
+    <LinearLayout
+        android:id="@+id/layoutPanduan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/logoSponsor"
+            android:layout_width="300dp"
+            android:layout_height="80dp"
+            android:src="@drawable/logo_sponsor"
+            android:layout_marginBottom="8dp"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/txtPanduan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Panduan Tindakan"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="32dp" />
+
+        <Button
+            android:id="@+id/btnBahaya"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tanda Bahaya Kesehatan"
+            android:layout_marginBottom="16dp"
+            android:textColor="@color/button_text"
+            android:backgroundTint="@color/button_bg"/>
+
+        <Button
+            android:id="@+id/btnPenanganan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Langkah Penanganan"
+            android:layout_marginBottom="16dp"
+            android:textColor="@color/button_text"
+            android:backgroundTint="@color/button_bg"/>
+
+        <Button
+            android:id="@+id/btnPencegahan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Langkah Pencegahan"
+            android:layout_marginBottom="16dp"
+            android:textColor="@color/button_text"
+            android:backgroundTint="@color/button_bg"/>
+
+    </LinearLayout>
+</ScrollView>

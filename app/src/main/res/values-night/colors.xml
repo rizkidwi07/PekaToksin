@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna teks utama untuk dark mode -->
+    <color name="text_primary">#FFFFFF</color>
+
+    <!-- Warna latar belakang fragment home (hitam atau abu gelap) -->
+    <color name="background_primary">#121212</color>
+
+    <!-- Warna teks tombol atau sekunder -->
+    <color name="text_secondary">#666666</color>
+
+    <!-- Tambahan jika diperlukan -->
+    <color name="button_bg">#D2C1B6</color> <!-- cream -->
+    <color name="button_text">#000000</color> <!-- hitam -->
+    <color name="button_pressed">#B69E8C</color> <!-- contoh: cream lebih gelap -->
+    <color name="bottom_nav_ripple">#D2C1B6</color> <!-- cream -->
+
+</resources>

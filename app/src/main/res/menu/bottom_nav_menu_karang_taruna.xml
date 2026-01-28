@@ -1,0 +1,22 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home_karang_taruna"
+        android:icon="@drawable/ic_home"
+        android:title="Beranda" />
+
+    <item
+        android:id="@+id/navigation_data_master"
+        android:icon="@drawable/ic_data"
+        android:title="Data Master" />
+
+    <item
+        android:id="@+id/navigation_laporan"
+        android:icon="@drawable/ic_report"
+        android:title="Laporan" />
+
+    <item
+        android:id="@+id/navigation_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="Keluar" />
+</menu>

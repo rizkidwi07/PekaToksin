@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "969234893968",
+    "project_id": "peka-toksin-c52c4",
+    "storage_bucket": "peka-toksin-c52c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969234893968:android:e68d16c8a15fe813acdc15",
+        "android_client_info": {
+          "package_name": "com.unikom.pekatoksin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC759CBcfgp4kc_aYBNujtYqSywRnTx0L8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
